@@ -1,0 +1,18 @@
+{
+  "name": "praman-minds-spend-guard",
+  "version": "1.0.0",
+  "description": "Two-Mind Spend Guard and General-Purpose Mind separating planner proposals from Telegraph WASM and Miner #6314 cryptographic verification.",
+  "type": "module",
+  "scripts": {
+    "test": "node examples/minds-spend-guard/test-two-minds.mjs && node examples/general-purpose-mind/test-general-purpose-mind.mjs",
+    "demo": "node examples/minds-spend-guard/demo-minds-spend-guard.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@solana/web3.js": "^1.95.8",
+    "@x402/evm": "^2.30.0",
+    "@x402/fetch": "^2.30.0",
+    "viem": "^2.57.17"
+  },
+  "license": "MIT"
+}
